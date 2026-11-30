@@ -71,5 +71,25 @@
       "Ai",
       "Canva Ai"
     ]
+  },
+  {
+    "id": "elevenlabs-ai",
+    "title": "ElevenLabs AI: How to Create AI Voices, Voiceovers, and Dubbing",
+    "slug": "elevenlabs-ai",
+    "description": "Learn how to use ElevenLabs AI to generate realistic voices, create voiceovers, clone voices, convert text to speech, and dub audio into different languages.",
+    "image": "ai_tools/ai_tools_photo/elevenlabs/elevenlabs-ai-voice-generator.jpg",
+    "imageAlt": "ElevenLabs AI voice generator showing AI voiceovers, voice cloning, and multilingual dubbing",
+    "article": "ai_tools/articles/elevenlabs-ai.html",
+    "category": "AI & Tools",
+    "author": "Zoon Labss Editorial Team",
+    "publishedAt": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "featured": false,
+    "tags": [
+      "ai tools",
+      "guide",
+      "ElevenLabs",
+      "AI voice generator"
+    ]
   }
 ]
