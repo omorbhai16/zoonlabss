@@ -93,5 +93,27 @@
     "buying guide",
     "computer"
   ]
+},
+{
+  "id": "iphone-18-pro-max-vs-samsung-galaxy-s26-ultra",
+  "title": "iPhone 18 Pro Max vs Samsung Galaxy S26 Ultra: Which Smartphone Is Better?",
+  "slug": "iphone-18-pro-max-vs-samsung-galaxy-s26-ultra",
+  "description": "iPhone 18 Pro Max vs Samsung Galaxy S26 Ultra compared. Explore display, camera, performance, battery, software, and key differences to choose the right flagship smartphone.",
+  "image": "product_gadget/product_gadget_photo/iphone-18-pro-max-vs-samsung-galaxy-s26-ultra/iphone-18-pro-max-vs-galaxy-s26-ultra.jpg",
+  "imageAlt": "Apple iPhone 18 Pro Max and Samsung Galaxy S26 Ultra displayed side by side",
+  "article": "product_gadget/articles/iphone-18-pro-max-vs-samsung-galaxy-s26-ultra.html",
+  "category": "Product & Gadget",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "featured": false,
+  "tags": [
+    "product gadget",
+    "smartphone",
+    "iphone",
+    "samsung",
+    "comparison",
+    "buying guide"
+  ]
 }
 ]
