@@ -91,5 +91,27 @@
       "ElevenLabs",
       "AI voice generator"
     ]
-  }
+  },
+  {
+  "id": "google-notebooklm",
+  "title": "Google NotebookLM: How to Use AI to Study, Research, and Summarize Documents",
+  "slug": "google-notebooklm",
+  "description": "Learn how Google NotebookLM, now called Gemini Notebook, helps you study, research, and summarize your own sources. Follow this beginner-friendly guide.",
+  "image": "ai_tools/ai_tools_photo/google-notebooklm/google-notebooklm.jpg",
+  "imageAlt": "Google NotebookLM helping organize study sources, answer questions, and create an audio overview on a laptop",
+  "article": "ai_tools/articles/google-notebooklm.html",
+  "category": "AI & Tools",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "featured": false,
+  "tags": [
+    "ai tools",
+    "google notebooklm",
+    "gemini notebook",
+    "ai research",
+    "study tools",
+    "document summarizer"
+  ]
+}
 ]
