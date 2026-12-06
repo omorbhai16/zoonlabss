@@ -88,5 +88,25 @@
       "games",
       "guide"
     ]
-  }
+  },
+
+{
+  "id": "roblox-explained",
+  "title": "Roblox Explained: How to Play, Create Games and Make Your Own Experience",
+  "slug": "roblox-explained",
+  "description": "Discover Roblox and learn how to create an account, play millions of user-created games, use Roblox Studio, build your own games, and share your experiences with other players.",
+  "image": "games/games_photo/roblox_explained/roblox-explained.jpg",
+  "imageAlt": "Roblox virtual world showing player avatars and different user-created game environments",
+  "article": "games/articles/roblox-explained.html",
+  "category": "Games",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featured": false,
+  "tags": [
+    "games",
+    "guide"
+  ]
+}
+
 ]
