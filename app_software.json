@@ -92,5 +92,26 @@
       "app software",
       "guide"
     ]
-  }
+  },
+  {
+  "id": "obsidian-app-review",
+  "title": "Obsidian App Review: How to Organize Your Notes and Build a Second Brain",
+  "slug": "obsidian-app-review",
+  "description": "Learn how Obsidian works, organize your notes with folders and links, connect ideas, and build a personal knowledge system with this beginner-friendly guide.",
+  "image": "app_software/app_software_photo/obsidian/obsidian-app-review.jpg",
+  "imageAlt": "Obsidian note-taking app interface showing organized notes and a connected knowledge graph",
+  "article": "app_software/articles/obsidian-app-review.html",
+  "category": "Apps & Software",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "featured": false,
+  "tags": [
+    "app software",
+    "guide",
+    "note taking",
+    "productivity",
+    "obsidian"
+  ]
+}
 ]
