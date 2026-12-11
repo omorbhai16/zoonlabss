@@ -113,5 +113,26 @@
     "productivity",
     "obsidian"
   ]
+},
+{
+  "id": "windows-11-running-slow",
+  "title": "Windows 11 Running Slow? 15 Ways to Make Your PC Faster",
+  "slug": "windows-11-running-slow",
+  "description": "Is your Windows 11 PC running slow? Try these 15 practical ways to improve performance, free up storage, reduce background activity, and find hardware limits.",
+  "image": "app_software/app_software_photo/windows-11-running-slow/windows-11-running-slow.jpg",
+  "imageAlt": "Windows 11 desktop showing a Performance window with CPU, memory, and disk usage graphs",
+  "article": "app_software/articles/windows-11-running-slow.html",
+  "category": "Apps & Software",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "featured": false,
+  "tags": [
+    "app software",
+    "windows 11",
+    "pc performance",
+    "troubleshooting",
+    "guide"
+  ]
 }
 ]
