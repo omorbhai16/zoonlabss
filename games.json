@@ -107,6 +107,23 @@
     "games",
     "guide"
   ]
+},
+{
+  "id": "train-simulator-bangladesh",
+  "title": "Train Simulator Bangladesh: Experience Train Driving in a Bangladeshi Setting",
+  "slug": "train-simulator-bangladesh",
+  "description": "Explore Train Simulator Bangladesh by Rahamat Studio, a mobile railway simulation game featuring Bangladeshi trains, railway stations, signals, train sounds, and offline gameplay.",
+  "image": "games/games_photo/train_simulator_bangladesh/train-simulator-bangladesh.png",
+  "imageAlt": "A Bangladesh-inspired passenger train travelling beside a railway platform through green countryside",
+  "article": "games/articles/train-simulator-bangladesh.html",
+  "category": "Games",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "tags": [
+    "games",
+    "guide"
+  ]
 }
-
 ]
