@@ -125,5 +125,23 @@
     "games",
     "guide"
   ]
+},
+{
+  "id": "euro-truck-simulator-2",
+  "title": "Euro Truck Simulator 2: Experience the Life of a Professional Truck Driver",
+  "slug": "euro-truck-simulator-2",
+  "description": "Discover Euro Truck Simulator 2, a truck driving simulation game where you deliver cargo across Europe, explore roads and cities, customize trucks, and experience life as a professional truck driver.",
+  "image": "games/games_photo/euro_truck_simulator_2/euro_truck_simulator_2_main.jpg",
+  "imageAlt": "Euro Truck Simulator 2 gameplay showing a truck driving along a European highway",
+  "article": "games/articles/euro_truck_simulator_2.html",
+  "category": "Games",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "tags": [
+    "games",
+    "guide"
+  ]
 }
 ]
