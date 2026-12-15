@@ -163,7 +163,6 @@
     "buying guide"
   ]
 },
-
 {
   "id": "wireless-earbuds-vs-headphones",
   "title": "Wireless Earbuds vs Headphones: Which One Should You Buy?",
@@ -185,6 +184,30 @@
     "wireless headphones",
     "audio devices",
     "comparison",
+    "buying guide"
+  ]
+},
+{
+  "id": "10000mah-vs-20000mah-power-bank",
+  "title": "10000mAh vs 20000mAh Power Bank: Which One Is Right for You?",
+  "slug": "10000mah-vs-20000mah-power-bank",
+  "description": "Compare 10000mAh and 20000mAh power banks. Learn about charging capacity, portability, charging speed, and which size is better for your daily needs.",
+  "image": "product_gadget/product_gadget_photo/10000mah-vs-20000mah-power-bank/10000mah-vs-20000mah-power-bank.jpg",
+  "imageAlt": "10,000mAh and 20,000mAh power banks shown side by side",
+  "article": "product_gadget/articles/10000mah-vs-20000mah-power-bank.html",
+  "category": "Product & Gadget",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "featured": false,
+  "tags": [
+    "product gadget",
+    "power bank",
+    "10000mAh power bank",
+    "20000mAh power bank",
+    "portable charger",
+    "charging capacity",
+    "technology comparison",
     "buying guide"
   ]
 }
