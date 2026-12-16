@@ -206,7 +206,53 @@
     "role-playing-game",
     "life-simulation"
   ]
+},
+{
+  "id": "terraria",
+  "title": "Terraria: Explore, Build, and Survive in a 2D Adventure",
+  "slug": "terraria",
+  "description": "Explore Terraria, a 2D sandbox adventure where you dig underground, craft equipment, build homes, fight enemies, and discover a world of your own.",
+  "image": "games/games_photo/terraria/terraria_main.jpg",
+  "imageAlt": "Terraria pixel art world showing a player exploring a colorful landscape",
+  "article": "games/articles/terraria.html",
+  "category": "Games",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "featured": false,
+  "tags": [
+    "games",
+    "terraria",
+    "sandbox",
+    "adventure",
+    "survival",
+    "crafting",
+    "building"
+  ]
+},
+{
+  "id": "spiritfarer",
+  "title": "Spiritfarer: Build a Boat and Help Spirits Move On",
+  "slug": "spiritfarer",
+  "description": "Discover Spiritfarer, a cozy adventure game where you build and manage a boat, care for spirit passengers, explore the world, and help them move on.",
+  "image": "games/games_photo/spiritfarer/spiritfarer_main.jpg",
+  "imageAlt": "Spiritfarer artwork showing Stella and her boat during a colorful journey across the sea",
+  "article": "games/articles/spiritfarer.html",
+  "category": "Games",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "featured": false,
+  "tags": [
+    "games",
+    "spiritfarer",
+    "adventure",
+    "management",
+    "exploration",
+    "farming",
+    "crafting",
+    "cozy-games"
+  ]
 }
-
 
 ]
