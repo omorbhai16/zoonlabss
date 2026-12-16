@@ -143,5 +143,70 @@
     "games",
     "guide"
   ]
+},
+{
+  "id": "genshin-impact",
+  "title": "Genshin Impact: Exploring a Beautiful Open-World Adventure",
+  "slug": "genshin-impact",
+  "description": "Explore Genshin Impact, an open-world RPG featuring beautiful landscapes, elemental combat, unique characters, exciting quests, and adventures across Teyvat.",
+  "image": "games/games_photo/genshin_impact/genshin_impact_main.jpg",
+  "imageAlt": "Genshin Impact gameplay showing the Traveler exploring the fantasy world of Teyvat",
+  "article": "games/articles/genshin_impact.html",
+  "category": "Games",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "featured": false,
+  "tags": [
+    "games",
+    "open-world",
+    "rpg",
+    "adventure"
+  ]
+},
+{
+  "id": "among-us",
+  "title": "Among Us: The Social Deduction Game That Tests Your Trust",
+  "slug": "among-us",
+  "description": "Discover Among Us, the multiplayer social deduction game where Crewmates complete tasks, Impostors deceive the crew, and every meeting tests your trust.",
+  "image": "games/games_photo/among_us/among_us_main.jpg",
+  "imageAlt": "Among Us crewmates standing together inside a spaceship",
+  "article": "games/articles/among_us.html",
+  "category": "Games",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "featured": false,
+  "tags": [
+    "games",
+    "among-us",
+    "multiplayer",
+    "social-deduction",
+    "strategy"
+  ]
+},
+{
+  "id": "stardew-valley",
+  "title": "Stardew Valley: Build Your Dream Farm and Enjoy Peaceful Gameplay",
+  "slug": "stardew-valley",
+  "description": "Discover Stardew Valley, a country-life RPG where you grow crops, raise animals, explore caves, catch fish, and build your dream farm.",
+  "image": "games/games_photo/stardew_valley/stardew_valley_main.jpg",
+  "imageAlt": "Stardew Valley farm with crops, a farmhouse, and peaceful countryside scenery",
+  "article": "games/articles/stardew_valley.html",
+  "category": "Games",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "featured": false,
+  "tags": [
+    "games",
+    "stardew-valley",
+    "farming-game",
+    "simulation",
+    "role-playing-game",
+    "life-simulation"
+  ]
 }
+
+
 ]
