@@ -1,0 +1,16 @@
+[
+  {
+    "id": "2026-11",
+    "title": "November 2026 Monthly Performance Report",
+    "description": "Website performance for November 2026: Google Analytics 4 data (November 1\u201330) and Google Search Console data (November 2\u201330).",
+    "image": "media_kit/Mediakit_monthly_data_photo/November/november-2026.jpg",
+    "imageAlt": "Google Search Console Performance report for zoonlabss.com, November 2 to 30, 2026",
+    "article": "media_kit/articles/november-2026.html",
+    "reportDate": "2026-11-30",
+    "highlights": [
+      { "label": "GA4 active users", "value": "32" },
+      { "label": "GA4 views", "value": "1.8K" },
+      { "label": "GSC clicks", "value": "104" }
+    ]
+  }
+]
