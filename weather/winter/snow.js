@@ -10,7 +10,8 @@
   var DENSITY = 9000;   // কম সংখ্যা = বেশি তুষার
   var MAX_PILE = 18;    // বক্সের উপরে সর্বোচ্চ কত px জমবে
   var STICK = 55;       // প্রতিটি দানা কতটা তুষার জমায়
-  var BRUSH = 24;       // মাউস দিয়ে কত px জায়গার তুষার সরে
+  var BRUSH = 10;       // মাউস বা আঙুলের দুপাশে কত px তুষার গুটিয়ে নেয়
+  var MAX_BALL = 26;    // তুষারের দলা সর্বোচ্চ কত বড় হবে (ব্যাসার্ধ, px)
   /* তুষার শুধু এই বক্সগুলোর উপরে জমে। নতুন বক্সে চাইলে HTML-এ data-snow লিখুন। */
   var BOXES = [
     ".search input", ".search button", ".toolbar input", ".card", ".btn",
@@ -35,7 +36,7 @@
   var W = 0, H = 0, flakes = [], balls = [], boxes = [];
   var piles = new Map();
   var last = 0, nextScan = 0, quietUntil = 0;
-  var lastScroll = 0, mouse = null;
+  var lastScroll = 0;
 
   function rand(a, b) { return a + Math.random() * (b - a); }
 
@@ -135,6 +136,7 @@
     for (var pass = 0; pass < 2; pass++) {
       for (i = 0; i < n - 1; i++) {
         var j = pass ? n - 2 - i : i;
+        if (Math.min(h[j], h[j + 1]) < 0.3) continue; // সরানো জায়গা ফাঁকাই থাকে
         var diff = h[j] - h[j + 1];
         if (Math.abs(diff) > 1.5) {
           move = (diff - (diff > 0 ? 1.5 : -1.5)) * 0.35;
@@ -158,28 +160,42 @@
     });
   }
 
-  /* একটি অংশের তুষার তুলে গোল গোল বল বানিয়ে ফেলে দেওয়া */
-  function knock(p, from, to, left, top, vx) {
-    var sum = 0;
-    for (var i = from; i <= to; i++) {
-      sum += p.h[i] * COL;
-      p.h[i] = 0;
-      if (sum >= 45 || (i === to && sum > 6)) {
-        addBall(left + i * COL, top - 4, Math.min(6.5, 1.5 + Math.sqrt(sum) * 0.45),
-                vx + rand(-45, 45), rand(-70, 10));
-        sum = 0;
-      }
+  /* স্ক্রল করলে: বক্সের সব তুষার একটি দলা হয়ে পড়ে */
+  function gather(p, left, top, x, vx) {
+    var sum = 0, i;
+    for (i = 0; i < p.h.length; i++) sum += p.h[i] * COL;
+    if (sum < 100) return; // দু-একটি দানায় দলা হয় না
+    for (i = 0; i < p.h.length; i++) p.h[i] = 0;
+    p.spill = [0, 0];
+    p.busy = false;
+    var r = Math.max(6, Math.min(MAX_BALL, Math.sqrt(sum / Math.PI) * 0.8));
+    x = Math.max(left, Math.min(left + p.h.length * COL, x));
+    if (balls.length < 450) balls.push({ x: x, y: top - r, r: r, vx: vx, vy: -60, big: true, turn: 0 });
+  }
+
+  function drawBall(o) {
+    ctx.beginPath();
+    dot(o.x, o.y, o.r);
+    paintDots();
+    /* ভেতরের হালকা ছোপ ঘুরতে থাকে, তাই দলাটি গড়াচ্ছে বলে মনে হয় */
+    ctx.beginPath();
+    for (var k = 0; k < 3; k++) {
+      var a = o.turn + k * 2.1;
+      dot(o.x + Math.cos(a) * o.r * 0.5, o.y + Math.sin(a) * o.r * 0.5, o.r * (0.22 - k * 0.04));
     }
+    ctx.fillStyle = "#cde2f8";
+    ctx.fill();
   }
 
   /* স্ক্রল করলে ঝাঁকুনিতে সব জমা তুষার পড়ে যায় */
   function shake() {
+    release();
     piles.forEach(function (p, node) {
       if (!p.busy || !node.isConnected) return;
       var r = node.getBoundingClientRect();
       if (r.top > -20 && r.top < H + 20) {
         var left = r.left + (r.width - p.h.length * COL) / 2;
-        knock(p, 0, p.h.length - 1, left, r.top, 0);
+        gather(p, left, r.top, left + p.h.length * COL / 2, rand(-40, 40));
       }
     });
     piles.clear();
@@ -261,27 +277,66 @@
       o.x += o.vx * dt;
       o.y += o.vy * dt;
       if (o.y > H + 10) return false;
-      dot(o.x, o.y, o.r);
+      if (o.big) o.turn += (o.vx / o.r) * dt + 3 * dt;
+      else dot(o.x, o.y, o.r);
       return true;
     });
     paintDots();
+    balls.forEach(function (o) { if (o.big) drawBall(o); });
+    if (held) {
+      if (now - held.time > 450 || !held.node.isConnected) release();
+      else if (held.sum > 0) {
+        var hr = radius(held.sum);
+        drawBall({ x: held.x, y: held.node.getBoundingClientRect().top - hr, r: hr, turn: held.turn });
+      }
+    }
   }
 
-  /* মাউস বা আঙুল দিয়ে তুষার ফেলে দেওয়া */
+  /* মাউস বা আঙুল যতটুকু পথ যায়, শুধু ততটুকুর তুষার গুটিয়ে দলা হয়; বাকিটা থেকে যায় */
+  var held = null; // এখন যে দলাটি গড়ানো হচ্ছে
+
+  function radius(sum) {
+    return Math.max(3, Math.min(MAX_BALL, Math.sqrt(sum / Math.PI) * 0.8));
+  }
+  /* দলাটি ছেড়ে দিলে নিচে পড়ে যায় */
+  function release() {
+    if (!held) return;
+    if (held.sum > 0 && balls.length < 450) {
+      var r = radius(held.sum);
+      balls.push({ x: held.x, y: held.node.getBoundingClientRect().top - r, r: r,
+                   vx: held.vx, vy: -40, big: r > 6, turn: held.turn });
+    }
+    held = null;
+  }
   function sweep(x, y) {
-    var vx = mouse ? Math.max(-120, Math.min(120, (x - mouse.x) * 6)) : 0;
-    mouse = { x: x, y: y };
+    var found = null;
     boxes.forEach(function (box) {
       var p = piles.get(box.node);
-      if (!p || !p.busy) return;
+      if (found || !p || (!p.busy && !(held && held.node === box.node))) return;
       var r = box.node.getBoundingClientRect();
       var width = p.h.length * COL;
       var left = r.left + (r.width - width) / 2;
-      if (y < r.top - p.max - 12 || y > r.top + 10) return;
-      var from = Math.max(0, Math.floor((x - BRUSH - left) / COL));
-      var to = Math.min(p.h.length - 1, Math.floor((x + BRUSH - left) / COL));
-      if (from <= to) knock(p, from, to, left, r.top, vx);
+      var extra = held && held.node === box.node ? radius(held.sum) : 0;
+      if (y < r.top - p.max - 14 - extra || y > r.top + 12) return;
+      if (x < left - BRUSH || x > left + width + BRUSH) return;
+      found = { node: box.node, p: p, left: left, width: width };
     });
+    if (!found) return release();
+    if (held && held.node !== found.node) release();
+    if (!held) held = { node: found.node, sum: 0, x: x, vx: 0, turn: 0, time: 0 };
+
+    var p = found.p;
+    var from = Math.max(0, Math.floor((Math.min(held.x, x) - BRUSH - found.left) / COL));
+    var to = Math.min(p.h.length - 1, Math.floor((Math.max(held.x, x) + BRUSH - found.left) / COL));
+    for (var i = from; i <= to; i++) {
+      held.sum += p.h[i] * COL;
+      p.h[i] = 0;
+    }
+    var nx = Math.max(found.left, Math.min(found.left + found.width, x));
+    held.vx = Math.max(-90, Math.min(90, (nx - held.x) * 6));
+    held.turn += (nx - held.x) / radius(held.sum);
+    held.x = nx;
+    held.time = performance.now();
   }
 
   function start() {
@@ -298,6 +353,8 @@
       quietUntil = performance.now() + 350;
       shake();
     }, { passive: true });
+    window.addEventListener("pointerup", release, { passive: true });
+    window.addEventListener("touchend", release, { passive: true });
     window.addEventListener("pointermove", function (e) { sweep(e.clientX, e.clientY); }, { passive: true });
     window.addEventListener("pointerdown", function (e) { sweep(e.clientX, e.clientY); }, { passive: true });
     window.addEventListener("touchmove", function (e) {
