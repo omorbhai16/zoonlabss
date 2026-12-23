@@ -1,0 +1,26 @@
+{
+  "redirects": [
+    {
+      "source": "/product/articles/8gbram-16gbram-32gbram-64gbram.html",
+      "destination": "https://www.zoonlabss.com/product_gadget/articles/8gbram-16gbram-32gbram-64gbram.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [{ "type": "host", "value": "zoonlabss.com" }],
+      "destination": "https://www.zoonlabss.com/",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "zoonlabss.com" }],
+      "destination": "https://www.zoonlabss.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}

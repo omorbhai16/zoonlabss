@@ -1,0 +1,32 @@
+[
+  {
+    "id": "winter-update-2026",
+    "title": "Snow Is Falling on Zoon Labss!",
+    "description": "Winter is here, and snow is now falling on our website.",
+    "tag": "Update",
+    "image": "zoon_adda/zoon_adda_photo/zoon_labss/winter-update.jpg",
+    "imageAlt": "A snowman under the moon on a snowy winter night",
+    "article": "zoon_adda/articles/winter-update-2026.html",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "light-and-dark-mode",
+    "title": "Light and Dark Mode Is Here",
+    "description": "Read the way you like: switch between a light and a dark screen.",
+    "tag": "Update",
+    "image": "zoon_adda/zoon_adda_photo/zoon_labss/light-dark-mode.jpg",
+    "imageAlt": "A screen split into a light half with a sun and a dark half with a moon",
+    "article": "zoon_adda/articles/light-and-dark-mode.html",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "welcome-to-zoon-adda",
+    "title": "Welcome to Zoon Adda",
+    "description": "Our new corner for fun stories, website news and friendly notes.",
+    "tag": "Update",
+    "image": "zoon_adda/zoon_adda_photo/zoon_labss/welcome-zoon-adda.jpg",
+    "imageAlt": "Two cups of tea with speech bubbles above them",
+    "article": "zoon_adda/articles/welcome-to-zoon-adda.html",
+    "publishedAt": "2026-12-24"
+  }
+]
