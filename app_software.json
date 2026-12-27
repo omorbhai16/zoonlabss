@@ -134,5 +134,50 @@
     "troubleshooting",
     "guide"
   ]
+},
+{
+  "id": "vlc-media-player",
+  "title": "VLC Media Player: Features, Supported Formats and How to Use It",
+  "slug": "vlc-media-player",
+  "description": "Discover VLC Media Player's main features, supported audio and video formats, subtitle options, playback controls, and how to use it.",
+  "image": "app_software/app_software_photo/vlc_media_player/vlc_media_player_main.jpg",
+  "imageAlt": "VLC Media Player interface displaying a video with playback controls",
+  "article": "app_software/articles/vlc_media_player.html",
+  "category": "Apps & Software",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "featured": false,
+  "tags": [
+    "app software",
+    "vlc media player",
+    "media player",
+    "video player",
+    "audio player",
+    "software guide"
+  ]
+},
+{
+  "id": "notion",
+  "title": "Notion: Features, Uses and How to Organize Your Work",
+  "slug": "notion",
+  "description": "Learn what Notion is, explore its main features, pages, databases, templates and collaboration tools, and discover how to organize your notes, tasks and projects.",
+  "image": "app_software/app_software_photo/notion/notion_main.jpg",
+  "imageAlt": "Notion workspace dashboard showing organized notes, a task list and a project database",
+  "article": "app_software/articles/notion.html",
+  "category": "Apps & Software",
+  "author": "Zoon Labss Editorial Team",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "featured": false,
+  "tags": [
+    "app software",
+    "notion",
+    "productivity",
+    "note taking",
+    "task management",
+    "project management",
+    "software guide"
+  ]
 }
 ]
