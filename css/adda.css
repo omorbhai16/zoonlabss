@@ -1,0 +1,11 @@
+/* Zoon Adda বক্স */
+.adda-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
+.adda-card { position: relative; background: #fff; color: #0b0f19; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; }
+.adda-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.adda-body { padding: 0.8rem 1rem 1rem; }
+.adda-card h3 { margin: 0 0 0.3rem; font-size: 1.05rem; line-height: 1.3; }
+.adda-card h3 a, .adda-card h3 a:hover { color: inherit; opacity: 1; text-decoration: none; }
+.adda-card h3 a::after { content: ""; position: absolute; inset: 0; }
+.adda-card:focus-within { outline: 3px solid #2563eb; outline-offset: 2px; }
+.adda-card p { margin: 0; font-size: 0.9rem; opacity: 1; max-width: none; color: var(--slate); }
+.adda-card .adda-meta { font-size: 0.78rem; margin-bottom: 0.3rem; }
