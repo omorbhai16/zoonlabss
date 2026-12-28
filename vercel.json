@@ -6,14 +6,29 @@
       "permanent": true
     },
     {
+      "source": "/blog/articles/ai-agents-vs-ai-chatbots.html",
+      "destination": "https://www.zoonlabss.com/ai_tools/articles/ai-agents-vs-ai-chatbots.html",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
-      "has": [{ "type": "host", "value": "zoonlabss.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "zoonlabss.com"
+        }
+      ],
       "destination": "https://www.zoonlabss.com/",
       "permanent": true
     },
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "zoonlabss.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "zoonlabss.com"
+        }
+      ],
       "destination": "https://www.zoonlabss.com/$1",
       "permanent": true
     },
