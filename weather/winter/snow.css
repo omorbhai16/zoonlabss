@@ -1,0 +1,11 @@
+/* Zoon Labss: শীতের তুষারপাত (শুধু snow.js এই ফাইল ব্যবহার করে) */
+.zl-snow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2000;
+  pointer-events: none; /* ক্লিক, লেখা সিলেক্ট বা স্ক্রলে বাধা দেয় না */
+}
+@media print {
+  .zl-snow { display: none; }
+}
