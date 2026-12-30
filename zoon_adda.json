@@ -1,0 +1,12 @@
+[
+  {
+    "id": "welcome-to-zoon-adda",
+    "title": "Welcome to Zoon Adda",
+    "description": "Our corner for friendly posts about the people and teams we work with.",
+    "tag": "Welcome",
+    "image": "zoon_adda/zoon_adda_photo/welcome_to_zoon_adda/welcome_to_zoon_adda.png",
+    "imageAlt": "Welcome to Zoon Adda",
+    "article": "zoon_adda/articles/welcome-to-zoon-adda.html",
+    "publishedAt": "2026-12-24"
+  }
+]
