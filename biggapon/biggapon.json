@@ -1,0 +1,16 @@
+[
+  {
+    "id": "wwcodework-chatgpt",
+    "company": "wwcodework",
+    "category": "ai_tools",
+    "title": "Sample sponsored article: ChatGPT",
+    "description": "A sample card. Replace it with the advertiser's real text.",
+    "article": "wwcodework/articles/ChatGPT.html",
+    "image": "wwcodework/image/ChatGPT/main-image.png",
+    "imageAlt": "Sample advertisement",
+    "video": "",
+    "sponsor": true,
+    "status": "activ",
+    "publishedAt": "2026-12-31"
+  }
+]

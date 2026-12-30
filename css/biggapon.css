@@ -1,0 +1,4 @@
+.biggapon { margin-bottom: 1.5rem; }
+.biggapon[hidden] { display: none; }
+.ad-sponsor { position: absolute; top: 0.6rem; right: 0.6rem; z-index: 1; }
+[data-biggapon-media] > * { margin-bottom: 1rem; max-width: 100%; height: auto; }

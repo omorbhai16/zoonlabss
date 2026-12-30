@@ -1,0 +1,62 @@
+/* Zoon Labss: Light / Dark Mode */
+.theme-toggle {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 2px solid var(--blue);
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  cursor: pointer;
+  z-index: 900;
+}
+.theme-toggle:hover { background: #fff; color: var(--blue); }
+.theme-toggle svg { width: 1.3rem; height: 1.3rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Dark Mode রং ---------- */
+html[data-theme="dark"] { color-scheme: dark; --slate: #a3b1c6; --gray: #1a2234; }
+html[data-theme="dark"] body { color: #e5e9f0; background: #111827; }
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .info-card,
+html[data-theme="dark"] .mk-feature,
+html[data-theme="dark"] .mk-month,
+html[data-theme="dark"] .mk-report,
+html[data-theme="dark"] .state,
+html[data-theme="dark"] .disclosure,
+html[data-theme="dark"] .share a,
+html[data-theme="dark"] .share button,
+html[data-theme="dark"] .zl-tr-panel,
+html[data-theme="dark"] .adda-card { background: #182032; color: #e5e9f0; border-color: #2c3850; }
+html[data-theme="dark"] .card:hover,
+html[data-theme="dark"] .share a:hover,
+html[data-theme="dark"] .share button:hover { border-color: #7cabff; }
+html[data-theme="dark"] .card h3 a,
+html[data-theme="dark"] .contact-list a,
+html[data-theme="dark"] .zl-tr-item { color: #e5e9f0; }
+html[data-theme="dark"] main a:not(.btn),
+html[data-theme="dark"] .share a:hover,
+html[data-theme="dark"] .btn-ghost,
+html[data-theme="dark"] .mk-month .mk-open { color: #8ab4ff; }
+html[data-theme="dark"] main .card h3 a,
+html[data-theme="dark"] main .contact-list a,
+html[data-theme="dark"] main .share a,
+html[data-theme="dark"] main .mk-month h3 a { color: #e5e9f0; }
+html[data-theme="dark"] .toolbar input,
+html[data-theme="dark"] .zl-tr-search { background: #182032; color: #e5e9f0; border-color: #55637d; }
+html[data-theme="dark"] .tag,
+html[data-theme="dark"] .article-body th,
+html[data-theme="dark"] .article-body td,
+html[data-theme="dark"] .related,
+html[data-theme="dark"] .share,
+html[data-theme="dark"] .archive-list li { border-color: #34415b; }
+html[data-theme="dark"] .article-body tbody th,
+html[data-theme="dark"] .article-body td { background-color: transparent; }
+html[data-theme="dark"] .disclosure { border-color: #55637d; }
+html[data-theme="dark"] .zl-tr-item:hover { background: #26314a; }
+html[data-theme="dark"] .zl-tr-item[aria-current="true"] { background: var(--blue); color: #fff; }
+html[data-theme="dark"] .share a.share-x path { fill: #fff; }
