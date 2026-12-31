@@ -83,3 +83,54 @@
   s.insertAdjacentHTML("beforebegin", '<link rel="stylesheet" href="' + new URL("../css/theme.css", s.src).href + '">');
   var j = document.createElement("script"); j.src = new URL("../js/theme.js", s.src).href; document.head.appendChild(j);
 })(document.currentScript);
+
+/* =====================================================================
+   নতুন বছরের ইন্ট্রো অ্যানিমেশন (newyear/intro.js)। সেটিংস শুধু এখানেই।
+   পরীক্ষা করতে ঠিকানার শেষে ?newyear=1 যোগ করুন।
+   ===================================================================== */
+(function (s) {
+  var CFG = {
+    enabled: true,            /* false দিলে পুরো বন্ধ */
+    frequency: "session",     /* "session" = ব্রাউজার সেশনে একবার, "daily" = দিনে একবার, "always" = প্রতিবার */
+    homeOnly: false,          /* true দিলে শুধু হোমপেজে */
+    showUntil: "2027-01-15",  /* এই তারিখের পর আর দেখাবে না (YYYY-MM-DD) */
+    seconds: 10                /* অ্যানিমেশন কত সেকেন্ড চলবে (৫ থেকে ১৫) */
+  };
+  if (!s) return;
+  try {
+    var force = /[?&]newyear=1\b/.test(location.search);
+    var now = new Date();
+    var today = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
+    if (!force) {
+      if (!CFG.enabled || today > CFG.showUntil) return;
+      if (CFG.homeOnly && new URL("../", s.src).pathname !== location.pathname.replace(/index\.html$/, "")) return;
+      if (CFG.frequency !== "always") {
+        var store = CFG.frequency === "daily" ? localStorage : sessionStorage;
+        var mark = CFG.frequency === "daily" ? today : "1";
+        if (store.getItem("zl_ny2027") === mark) return;
+        store.setItem("zl_ny2027", mark);
+      }
+    }
+    var secs = Math.min(15, Math.max(5, Number(CFG.seconds) || 8));
+    var cover = document.createElement("div");
+    cover.id = "zl-ny";
+    cover.setAttribute("data-seconds", secs);
+    cover.setAttribute("translate", "no");
+    cover.className = "notranslate";
+    cover.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;z-index:2147483000;background:#040818;overflow:hidden";
+    document.body.insertBefore(cover, document.body.firstChild);
+    var remove = function () {
+      if (cover.parentNode) cover.parentNode.removeChild(cover);
+      document.documentElement.classList.remove("zl-ny-lock");
+    };
+    /* কোনো কারণে অ্যানিমেশন আটকে গেলেও ওয়েবসাইট দেখা যাবে */
+    setTimeout(remove, (secs + 3) * 1000);
+    var j = document.createElement("script");
+    j.src = new URL("../newyear/intro.js", s.src).href;
+    j.onerror = remove;
+    document.head.appendChild(j);
+  } catch (e) {
+    var c = document.getElementById("zl-ny");
+    if (c) c.parentNode.removeChild(c);
+  }
+})(document.currentScript);
